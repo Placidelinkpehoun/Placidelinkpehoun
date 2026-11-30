@@ -24,7 +24,7 @@ BIO = ["I enjoy working on creative", "projects that draw on both my", "coding a
        "interested in video game", "development and build various", "projects in my free time."]
 THEMES = {"dark": "#E6EDF3", "light": "#1F2328"}  # bio text colour
 
-# same greys as the skill slots
+# Same greys as the skill slots
 CARD_TOP, CARD_BOTTOM = "#494949", "#2B2B2B"
 CARD_TITLE, CARD_TEXT, CARD_MUTED, CARD_TRACK = "#F0F0F0", "#E6E6E6", "#A9A9A9", "#1E1E1E"
 TOP_N = 8
